@@ -1,0 +1,14 @@
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" rx="24" fill="#FCFBF2"/>
+  <path d="M170 220C170 188 196 162 228 162H372C404 162 430 188 430 220V260C430 292 404 318 372 318H228C196 318 170 292 170 260V220Z" fill="#D8EBD4"/>
+  <path d="M278 182C278 182 286 150 324 150C362 150 370 182 370 182" stroke="#1E7C3A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M270 248C270 248 292 232 324 232C356 232 378 248 378 248" stroke="#1E7C3A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 280C256 280 279 264 324 264C369 264 392 280 392 280" stroke="#1E7C3A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 108C240 87 258 69 279 69H321C342 69 360 87 360 108V136C360 157 342 175 321 175H279C258 175 240 157 240 136V108Z" fill="#F9D36D"/>
+  <path d="M304 96L304 138" stroke="#9B6E1D" stroke-width="12" stroke-linecap="round"/>
+  <path d="M279 122C279 122 291 142 321 142" stroke="#9B6E1D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M100 332C100 295 130 266 167 266H433C470 266 500 295 500 332V358C500 373 487 386 472 386H128C113 386 100 373 100 358V332Z" fill="#E9F7EA"/>
+  <path d="M360 188L397 155" stroke="#1E7C3A" stroke-width="16" stroke-linecap="round"/>
+  <path d="M397 155L438 190" stroke="#1E7C3A" stroke-width="16" stroke-linecap="round"/>
+  <path d="M440 170C440 232 386 286 324 286C262 286 208 232 208 170" stroke="#1E7C3A" stroke-width="18" stroke-linecap="round" fill="none"/>
+</svg>
